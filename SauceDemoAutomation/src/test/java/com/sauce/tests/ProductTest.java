@@ -85,27 +85,6 @@ public class ProductTest extends BaseTest{
 		
 		
 	}
-	
-//    @Test(priority = 4)
-//    public void addProductToCart() {
-//
-//        login();
-//
-//        driver.findElement(
-//            By.id("add-to-cart-sauce-labs-backpack")
-//        ).click();
-//
-//        String cartCount = driver.findElement(
-//            By.className("shopping_cart_badge")
-//        ).getText();
-//
-//        Assert.assertEquals(
-//            cartCount,
-//            "1",
-//            "Product not added to cart"
-//        );
-//
-//        System.out.println("Product added to cart");
-//    }
+
 	
 }
